@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Porsche</title>
+
+    <style>
+        body {
+            background-color:white;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+       
+        .navbar {
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 40px;
+            position: sticky;
+            top: 0;
+        }
+
+        .nav-left {
+            color: beige;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-right a {
+            color: beige;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
+
+        .nav-right a:hover {
+            color: orange;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .car-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .car-box {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .car-box:hover {
+            transform: scale(1.05);
+        }
+
+        .car-box img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .car-box h3 {
+            margin-top: 10px;
+            color: black;
+        }
+
+        .car-box a {
+            text-decoration: none;
+            color: black;
+        }
+
+       
+        .navbar {
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+            z-index: 1000;
+        }
+
+        .nav-left {
+            color: black;
+            letter-spacing: 2px;
+        }
+
+        .nav-right a {
+            color: black;
+            font-weight: 500;
+        }
+
+        .nav-right a:hover {
+            color: #000;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="nav-left">Porsche</div>
+    <div class="nav-right">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+<h1>Our Car Models</h1>
+
+<div class="car-container">
+
+    <div class="car-box">
+        <a href="index.html">
+            <img src="./images/Porsche 911.jpg">
+            <h3>Porsche 911</h3>
+        </a>
+    </div>
+
+    <div class="car-box">
+        <a href="index.html">
+            <img src="./images/taycan-exterior-right-front-three-quarter-5.webp">
+            <h3>Taycan</h3>
+        </a>
+    </div>
+
+    <div class="car-box">
+        <a href="index.html">
+            <img src="./images/52b186e60e7bc202eed67e407f0a8b82.jpg">
+            <h3>Panamera</h3>
+        </a>
+    </div>
+
+    <div class="car-box">
+        <a href="index.html">
+            <img src="./images/d2b074c326b7449d4367c67c8fd8dd96.jpg">
+            <h3>Cayenne</h3>
+        </a>
+    </div>
+
+    <div class="car-box">
+        <a href="index.html">
+            <img src="./images/8baac37e5c8718717546fd18bf776579.jpg">
+            <h3>Macan</h3>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Porsche</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .navbar {
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-left {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: black;
+        }
+
+        .nav-right a {
+            text-decoration: none;
+            color: black;
+            margin-left: 25px;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .nav-right a:hover {
+            text-decoration: underline;
+        }
+
+        .header {
+            text-align: center;
+            padding: 50px 20px 30px;
+            background-color: white;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+    
+        .contact-info {
+            background-color: white;
+            width: 350px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .contact-info p {
+            margin-bottom: 12px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        
+        .contact-form {
+            background-color: white;
+            width: 380px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            background-color: black;
+            color: beige;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: white;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="nav-left">Porsche</div>
+    <div class="nav-right">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+
+<div class="header">
+    <h1>Contact Porsche</h1>
+    <p>We’re here to assist you with sales, service, and test drive inquiries</p>
+</div>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h2>Porsche Centre Chennai</h2>
+        <p><strong>Address:</strong><br>
+        Chennai, Tamil Nadu – 600096</p>
+
+        <p><strong>Phone:</strong><br>
+        +91 ************ </p>
+
+        <p><strong>Email:</strong><br>
+        support@porscheindia.com</p>
+
+        <p><strong>Working Hours:</strong><br>
+        Mon – Sat: 9:00 AM – 7:00 PM<br>
+        Sunday: Closed</p>
+    </div>
+
+    
+    <div class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Your Name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Your Email" required>
+
+            <label>Phone</label>
+            <input type="tel" placeholder="Your Phone Number">
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2025 Porsche India. All Rights Reserved.
+</div>
+
+</body>
+</html>

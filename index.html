@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Porsche</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        .bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.55);
+            z-index: -1;
+        }
+
+        .navbar {
+            background-color:#f2f2f2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-left {
+            color: beige;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-right a {
+            color: beige;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .nav-right a:hover {
+            color: orange;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            width: 70%;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .content {
+            background-color: #f2f2f2;
+            color: black;
+            padding: 40px 0;
+        }
+
+        table {
+            margin: 30px auto;
+            border-collapse: collapse;
+            width: 70%;
+            background-color: white;
+        }
+
+        th {
+            background-color: black;
+            color: beige;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        h2 {
+            background-color: black;
+            color: beige;
+            padding: 10px;
+            margin-top: 40px;
+        }
+
+        form {
+            background-color: white;
+            width: 40%;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"], button {
+            padding: 10px 20px;
+            margin-top: 10px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            background-color: black;
+            color: beige;
+        }
+
+        input[type="submit"]:hover,
+        button:hover {
+            background-color: #444;
+        }
+
+     
+        .navbar {
+            background: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .nav-left {
+            color: black;
+            letter-spacing: 2px;
+        }
+
+        .nav-right a {
+            color: black;
+            font-weight: 500;
+        }
+
+        
+        .hero {
+            align-items: flex-start;
+            justify-content: flex-end;
+            text-align: left;
+            padding: 60px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: 600;
+        }
+
+        .hero p {
+            width: 45%;
+        }
+
+        .overlay {
+            background: linear-gradient(
+                to top,
+                rgba(0,0,0,0.7) 0%,
+                rgba(0,0,0,0.3) 40%,
+                rgba(0,0,0,0) 70%
+            );
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <video class="bg-video" autoplay muted loop>
+        <source src="./images/150406-798441043_medium.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="navbar">
+        <div class="nav-left">Porsche</div>
+        <div class="nav-right">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </div>
+
+    <section class="hero">
+        <h1>Overfeel</h1>
+        <p>
+            Porsche was designed to turn heads and hearts.
+        </p>
+    </section>
+
+    <div class="content">
+
+        <table border="1">
+            <tr>
+                <th>Car Name</th>
+                <th>Model</th>
+                <th>Price</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>Porsche 911</td>
+                <td>SX100</td>
+                <td>₹15,00,000</td>
+                <td>2023</td>
+            </tr>
+            <tr>
+                <td>Taycan</td>
+                <td>SX200</td>
+                <td>₹18,50,000</td>
+                <td>2024</td>
+            </tr>
+            <tr>
+                <td>Panamera</td>
+                <td>SX200</td>
+                <td>₹23,50,000</td>
+                <td>2023</td>
+            </tr>
+            
+
+        </table>
+
+        <h2 id="contact">Contact Us</h2>
+
+        <form>
+            <label>Name:</label><br>
+            <input type="text"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email"><br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="5"></textarea><br><br>
+
+            <input type="submit" value="Send">
+            <button>Book Test Drive</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
